@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "run:file": "tsx"
   },
   "repository": {
     "type": "git",
@@ -18,7 +21,12 @@
   },
   "homepage": "https://github.com/RatnakarNGithub/LeetCode_Private_Practice#readme",
   "dependencies": {
-    "@types/node": "^20.3.3",
     "tslib": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.3.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
   }
 }
